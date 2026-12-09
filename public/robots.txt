@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://audiofacil.com.br/sitemap.xml
