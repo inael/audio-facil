@@ -11,7 +11,16 @@ const sites = [
   { name: 'DataFacil', url: 'https://data-facil.pages.dev' },
   { name: 'ValidaFacil', url: 'https://valida-facil.pages.dev' },
   { name: 'CoresFacil', url: 'https://cores-facil.pages.dev' },
+  { name: 'JogosFacil', url: 'https://jogos-facil.pages.dev' },
+  { name: 'DescontoFacil', url: 'https://desconto-facil.pages.dev' },
+  { name: 'MapaFacil', url: 'https://mapa-facil-bym.pages.dev' },
   { name: 'TimerFacil', url: 'https://timer-facil.pages.dev' },
+  { name: 'CurriculoFacil', url: 'https://curriculo-facil-36r.pages.dev' },
+  { name: 'SorteioFacil', url: 'https://sorteio-facil.pages.dev' },
+  { name: 'GeradorFacil', url: 'https://gerador-facil.pages.dev' },
+  { name: 'NotaFacil', url: 'https://nota-facil-6q5.pages.dev' },
+  { name: 'ImagemFacil', url: 'https://imagem-facil.pages.dev' },
+  { name: 'LegendaFacil', url: 'https://legenda-facil-kp2vwf7lg-inaels-projects-f2dcb9b7.vercel.app' },
 ]
 
 export default function Footer() {
