@@ -67,6 +67,22 @@ export default function Article() {
           <p>O mais importante: comece. A qualidade melhora com a pratica, e o publico perdoa imperfeicoes tecnicas quando o conteudo e bom.</p>
         </div>
         <MultiAd slot="1982393284" />
+      
+        {/* Ferramentas relacionadas */}
+        <div className="mt-8 p-6 bg-primary-50 rounded-xl border border-primary-200">
+          <h3 className="text-sm font-semibold text-gray-900 uppercase tracking-wider mb-3">Explore outras ferramentas gratuitas</h3>
+          <div className="flex flex-wrap gap-2">
+            <a href="https://legenda-facil.pages.dev" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white border border-gray-200 text-sm text-primary-600 hover:underline transition-colors">
+              LegendaFacil <span className="text-gray-400">- Legendas e transcricao</span>
+            </a>
+            <a href="https://converte-facil-cso.pages.dev" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white border border-gray-200 text-sm text-primary-600 hover:underline transition-colors">
+              ConverteFacil <span className="text-gray-400">- Conversor de unidades</span>
+            </a>
+            <a href="https://pdf-rapido.pages.dev" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white border border-gray-200 text-sm text-primary-600 hover:underline transition-colors">
+              PDFRapido <span className="text-gray-400">- Ferramentas de PDF</span>
+            </a>
+          </div>
+        </div>
       </article>
     </>
   )
