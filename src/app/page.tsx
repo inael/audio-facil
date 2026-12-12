@@ -19,7 +19,7 @@ const faqs = [
 ]
 
 export default function Home() {
-  const webAppJsonLd = { '@context': 'https://schema.org', '@type': 'WebApplication', name: 'Audio Facil', url: 'https://audiofacil.com.br', applicationCategory: 'MultimediaApplication', operatingSystem: 'Web', offers: { '@type': 'Offer', price: '0', priceCurrency: 'BRL' }, aggregateRating: { '@type': 'AggregateRating', ratingValue: '4.8', ratingCount: '320' } }
+  const webAppJsonLd = { '@context': 'https://schema.org', '@type': 'WebApplication', name: 'Audio Facil', url: 'https://audio.itbooster.com.br', applicationCategory: 'MultimediaApplication', operatingSystem: 'Web', offers: { '@type': 'Offer', price: '0', priceCurrency: 'BRL' }, aggregateRating: { '@type': 'AggregateRating', ratingValue: '4.8', ratingCount: '320' } }
   const faqJsonLd = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map(f => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) }
 
   return (

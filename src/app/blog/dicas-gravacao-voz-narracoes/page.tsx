@@ -1,7 +1,7 @@
 import Breadcrumbs from '@/components/Breadcrumbs'
 import MultiAd from '@/components/MultiAd'
 
-export const metadata = { title: '7 Dicas para Gravar Voz e Narracoes com Qualidade - Audio Facil', description: 'Tecnicas praticas para melhorar a qualidade das suas gravacoes de voz, narracoes e locucoes usando equipamento simples.', alternates: { canonical: 'https://audiofacil.com.br/blog/dicas-gravacao-voz-narracoes' } }
+export const metadata = { title: '7 Dicas para Gravar Voz e Narracoes com Qualidade - Audio Facil', description: 'Tecnicas praticas para melhorar a qualidade das suas gravacoes de voz, narracoes e locucoes usando equipamento simples.', alternates: { canonical: 'https://audio.itbooster.com.br/blog/dicas-gravacao-voz-narracoes' } }
 
 export default function Article() {
   const jsonLd = { '@context': 'https://schema.org', '@type': 'Article', headline: '7 Dicas para Gravar Voz e Narracoes com Qualidade', datePublished: '2026-11-23', author: { '@type': 'Organization', name: 'Audio Facil' }, publisher: { '@type': 'Organization', name: 'Audio Facil' } }

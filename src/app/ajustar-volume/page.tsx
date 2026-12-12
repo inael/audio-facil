@@ -38,7 +38,7 @@ export default function AjustarVolume() {
     setProcessing(false)
   }, [file, volume])
 
-  const jsonLd = { '@context': 'https://schema.org', '@type': 'WebApplication', name: 'Ajustar Volume de Audio Online', url: 'https://audiofacil.com.br/ajustar-volume', applicationCategory: 'MultimediaApplication', operatingSystem: 'Web', offers: { '@type': 'Offer', price: '0', priceCurrency: 'BRL' } }
+  const jsonLd = { '@context': 'https://schema.org', '@type': 'WebApplication', name: 'Ajustar Volume de Audio Online', url: 'https://audio.itbooster.com.br/ajustar-volume', applicationCategory: 'MultimediaApplication', operatingSystem: 'Web', offers: { '@type': 'Offer', price: '0', priceCurrency: 'BRL' } }
 
   return (
     <>

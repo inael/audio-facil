@@ -5,7 +5,7 @@ import MultiAd from '@/components/MultiAd'
 export const metadata = {
   title: 'Blog - Audio Facil | Dicas de Edicao de Audio e Producao',
   description: 'Artigos sobre edicao de audio, gravacao, formatos de som, producao de podcasts e ferramentas online gratuitas.',
-  alternates: { canonical: 'https://audiofacil.com.br/blog' },
+  alternates: { canonical: 'https://audio.itbooster.com.br/blog' },
 }
 
 const articles = [

@@ -57,7 +57,7 @@ export default function CortarAudio() {
     return `${m}:${sec.toString().padStart(2, '0')}`
   }
 
-  const jsonLd = { '@context': 'https://schema.org', '@type': 'WebApplication', name: 'Cortar Audio Online Gratis', url: 'https://audiofacil.com.br/cortar-audio', applicationCategory: 'MultimediaApplication', operatingSystem: 'Web', offers: { '@type': 'Offer', price: '0', priceCurrency: 'BRL' } }
+  const jsonLd = { '@context': 'https://schema.org', '@type': 'WebApplication', name: 'Cortar Audio Online Gratis', url: 'https://audio.itbooster.com.br/cortar-audio', applicationCategory: 'MultimediaApplication', operatingSystem: 'Web', offers: { '@type': 'Offer', price: '0', priceCurrency: 'BRL' } }
 
   return (
     <>

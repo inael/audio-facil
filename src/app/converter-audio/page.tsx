@@ -54,7 +54,7 @@ export default function ConverterAudio() {
     URL.revokeObjectURL(url)
   }
 
-  const jsonLd = { '@context': 'https://schema.org', '@type': 'WebApplication', name: 'Converter Audio Online Gratis', url: 'https://audiofacil.com.br/converter-audio', applicationCategory: 'MultimediaApplication', operatingSystem: 'Web', offers: { '@type': 'Offer', price: '0', priceCurrency: 'BRL' } }
+  const jsonLd = { '@context': 'https://schema.org', '@type': 'WebApplication', name: 'Converter Audio Online Gratis', url: 'https://audio.itbooster.com.br/converter-audio', applicationCategory: 'MultimediaApplication', operatingSystem: 'Web', offers: { '@type': 'Offer', price: '0', priceCurrency: 'BRL' } }
 
   return (
     <>

@@ -8,15 +8,15 @@ export const metadata: Metadata = {
   description: 'Ferramentas de audio online e gratuitas: cortar, converter, criar toque, ajustar volume, juntar audios e gravar voz. Sem cadastro, funciona no navegador.',
   keywords: ['audio online', 'cortar audio online gratis', 'converter audio', 'criar toque celular', 'gravar voz online', 'juntar audios', 'ajustar volume', 'editor audio online gratis sem cadastro'],
   authors: [{ name: 'Audio Facil' }],
-  metadataBase: new URL('https://audiofacil.com.br'),
+  metadataBase: new URL('https://audio.itbooster.com.br'),
   alternates: { canonical: '/', languages: { 'pt-BR': '/' } },
-  openGraph: { type: 'website', locale: 'pt_BR', url: 'https://audiofacil.com.br', siteName: 'Audio Facil', title: 'Audio Facil - Ferramentas de Audio Online Gratis', description: 'Cortar, converter, gravar e editar audio direto no navegador. Gratis e sem cadastro.', images: [{ url: '/og-image.png', width: 1200, height: 630 }] },
+  openGraph: { type: 'website', locale: 'pt_BR', url: 'https://audio.itbooster.com.br', siteName: 'Audio Facil', title: 'Audio Facil - Ferramentas de Audio Online Gratis', description: 'Cortar, converter, gravar e editar audio direto no navegador. Gratis e sem cadastro.', images: [{ url: '/og-image.png', width: 1200, height: 630 }] },
   robots: { index: true, follow: true, googleBot: { index: true, follow: true } },
   other: { 'google-adsense-account': 'ca-pub-6549371812887411' },
 }
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
-  const orgJsonLd = { '@context': 'https://schema.org', '@type': 'Organization', name: 'Audio Facil', url: 'https://audiofacil.com.br', logo: 'https://audiofacil.com.br/logo.png' }
+  const orgJsonLd = { '@context': 'https://schema.org', '@type': 'Organization', name: 'Audio Facil', url: 'https://audio.itbooster.com.br', logo: 'https://audio.itbooster.com.br/logo.png' }
   return (
     <html lang="pt-BR">
       <head>
@@ -28,7 +28,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
         <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6549371812887411" crossOrigin="anonymous" />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(orgJsonLd) }} />
-        <link rel="alternate" hrefLang="pt-BR" href="https://audiofacil.com.br" />
+        <link rel="alternate" hrefLang="pt-BR" href="https://audio.itbooster.com.br" />
       </head>
       <body className="bg-gray-50 text-gray-900 min-h-screen flex flex-col">
         <Header />

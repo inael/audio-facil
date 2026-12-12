@@ -1,7 +1,7 @@
 import Breadcrumbs from '@/components/Breadcrumbs'
 import MultiAd from '@/components/MultiAd'
 
-export const metadata = { title: 'Web Audio API: Como Funciona a Edicao de Audio no Navegador - Audio Facil', description: 'Entenda a tecnologia Web Audio API que permite processar e editar audio diretamente no navegador sem servidores.', alternates: { canonical: 'https://audiofacil.com.br/blog/web-audio-api-como-funciona' } }
+export const metadata = { title: 'Web Audio API: Como Funciona a Edicao de Audio no Navegador - Audio Facil', description: 'Entenda a tecnologia Web Audio API que permite processar e editar audio diretamente no navegador sem servidores.', alternates: { canonical: 'https://audio.itbooster.com.br/blog/web-audio-api-como-funciona' } }
 
 export default function Article() {
   const jsonLd = { '@context': 'https://schema.org', '@type': 'Article', headline: 'Web Audio API: Como Funciona a Edicao de Audio no Navegador', datePublished: '2026-11-26', author: { '@type': 'Organization', name: 'Audio Facil' }, publisher: { '@type': 'Organization', name: 'Audio Facil' } }

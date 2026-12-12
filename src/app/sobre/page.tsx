@@ -1,6 +1,6 @@
 import Breadcrumbs from '@/components/Breadcrumbs'
 
-export const metadata = { title: 'Sobre - Audio Facil', description: 'Conheca o AudioFacil: ferramentas de audio online e gratuitas feitas no Brasil.', alternates: { canonical: 'https://audiofacil.com.br/sobre' } }
+export const metadata = { title: 'Sobre - Audio Facil', description: 'Conheca o AudioFacil: ferramentas de audio online e gratuitas feitas no Brasil.', alternates: { canonical: 'https://audio.itbooster.com.br/sobre' } }
 
 export default function Sobre() {
   return (
@@ -23,7 +23,7 @@ export default function Sobre() {
         <h2>Privacidade</h2>
         <p>Nenhum dado pessoal e coletado. Nenhum arquivo e enviado para servidores. Leia nossa <a href="/privacidade">politica de privacidade</a>.</p>
         <h2>Contato</h2>
-        <p>Sugestoes ou problemas: <strong>contato@audiofacil.com.br</strong>.</p>
+        <p>Sugestoes ou problemas: <strong>contato@audio.itbooster.com.br</strong>.</p>
       </div>
     </div>
   )

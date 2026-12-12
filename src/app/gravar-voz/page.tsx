@@ -50,7 +50,7 @@ export default function GravarVoz() {
 
   const fmt = (s: number) => `${Math.floor(s / 60).toString().padStart(2, '0')}:${(s % 60).toString().padStart(2, '0')}`
 
-  const jsonLd = { '@context': 'https://schema.org', '@type': 'WebApplication', name: 'Gravador de Voz Online Gratis', url: 'https://audiofacil.com.br/gravar-voz', applicationCategory: 'MultimediaApplication', operatingSystem: 'Web', offers: { '@type': 'Offer', price: '0', priceCurrency: 'BRL' } }
+  const jsonLd = { '@context': 'https://schema.org', '@type': 'WebApplication', name: 'Gravador de Voz Online Gratis', url: 'https://audio.itbooster.com.br/gravar-voz', applicationCategory: 'MultimediaApplication', operatingSystem: 'Web', offers: { '@type': 'Offer', price: '0', priceCurrency: 'BRL' } }
 
   return (
     <>

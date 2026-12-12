@@ -1,6 +1,6 @@
 import Breadcrumbs from '@/components/Breadcrumbs'
 
-export const metadata = { title: 'Politica de Privacidade - Audio Facil', description: 'Politica de privacidade do AudioFacil conforme LGPD.', alternates: { canonical: 'https://audiofacil.com.br/privacidade' } }
+export const metadata = { title: 'Politica de Privacidade - Audio Facil', description: 'Politica de privacidade do AudioFacil conforme LGPD.', alternates: { canonical: 'https://audio.itbooster.com.br/privacidade' } }
 
 export default function Privacidade() {
   return (
@@ -21,7 +21,7 @@ export default function Privacidade() {
         <h2>5. Seus direitos (LGPD)</h2>
         <p>Como nao coletamos dados pessoais, os direitos da LGPD se aplicam aos cookies de terceiros, controlaveis nas configuracoes do navegador.</p>
         <h2>6. Contato</h2>
-        <p>Duvidas: <strong>contato@audiofacil.com.br</strong>.</p>
+        <p>Duvidas: <strong>contato@audio.itbooster.com.br</strong>.</p>
       </div>
     </div>
   )

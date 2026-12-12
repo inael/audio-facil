@@ -1,6 +1,6 @@
 import Breadcrumbs from '@/components/Breadcrumbs'
 
-export const metadata = { title: 'Termos de Uso - Audio Facil', description: 'Termos de uso do AudioFacil.', alternates: { canonical: 'https://audiofacil.com.br/termos' } }
+export const metadata = { title: 'Termos de Uso - Audio Facil', description: 'Termos de uso do AudioFacil.', alternates: { canonical: 'https://audio.itbooster.com.br/termos' } }
 
 export default function Termos() {
   return (
@@ -22,7 +22,7 @@ export default function Termos() {
         <h2>6. Legislacao</h2>
         <p>Regidos pela legislacao brasileira. Foro de Sao Paulo, SP.</p>
         <h2>7. Contato</h2>
-        <p><strong>contato@audiofacil.com.br</strong></p>
+        <p><strong>contato@audio.itbooster.com.br</strong></p>
       </div>
     </div>
   )

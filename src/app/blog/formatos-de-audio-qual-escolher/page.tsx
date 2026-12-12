@@ -1,7 +1,7 @@
 import Breadcrumbs from '@/components/Breadcrumbs'
 import MultiAd from '@/components/MultiAd'
 
-export const metadata = { title: 'MP3, WAV, OGG, AAC: Qual Formato de Audio Escolher? - Audio Facil', description: 'Comparativo completo dos formatos de audio mais usados. Saiba quando usar MP3, WAV, OGG, AAC e FLAC.', alternates: { canonical: 'https://audiofacil.com.br/blog/formatos-de-audio-qual-escolher' } }
+export const metadata = { title: 'MP3, WAV, OGG, AAC: Qual Formato de Audio Escolher? - Audio Facil', description: 'Comparativo completo dos formatos de audio mais usados. Saiba quando usar MP3, WAV, OGG, AAC e FLAC.', alternates: { canonical: 'https://audio.itbooster.com.br/blog/formatos-de-audio-qual-escolher' } }
 
 export default function Article() {
   const jsonLd = { '@context': 'https://schema.org', '@type': 'Article', headline: 'MP3, WAV, OGG, AAC: Qual Formato de Audio Escolher?', datePublished: '2026-12-05', author: { '@type': 'Organization', name: 'Audio Facil' }, publisher: { '@type': 'Organization', name: 'Audio Facil' } }

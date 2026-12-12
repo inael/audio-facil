@@ -1,7 +1,7 @@
 import Breadcrumbs from '@/components/Breadcrumbs'
 import MultiAd from '@/components/MultiAd'
 
-export const metadata = { title: 'Como Gravar um Podcast em Casa com Qualidade Profissional - Audio Facil', description: 'Guia completo para produzir podcasts com audio de qualidade usando equipamentos acessiveis e software gratuito.', alternates: { canonical: 'https://audiofacil.com.br/blog/como-gravar-podcast-em-casa' } }
+export const metadata = { title: 'Como Gravar um Podcast em Casa com Qualidade Profissional - Audio Facil', description: 'Guia completo para produzir podcasts com audio de qualidade usando equipamentos acessiveis e software gratuito.', alternates: { canonical: 'https://audio.itbooster.com.br/blog/como-gravar-podcast-em-casa' } }
 
 export default function Article() {
   const jsonLd = { '@context': 'https://schema.org', '@type': 'Article', headline: 'Como Gravar um Podcast em Casa com Qualidade Profissional', datePublished: '2026-12-02', author: { '@type': 'Organization', name: 'Audio Facil' }, publisher: { '@type': 'Organization', name: 'Audio Facil' } }

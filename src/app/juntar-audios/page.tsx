@@ -51,7 +51,7 @@ export default function JuntarAudios() {
     setProcessing(false)
   }, [files])
 
-  const jsonLd = { '@context': 'https://schema.org', '@type': 'WebApplication', name: 'Juntar Audios Online Gratis', url: 'https://audiofacil.com.br/juntar-audios', applicationCategory: 'MultimediaApplication', operatingSystem: 'Web', offers: { '@type': 'Offer', price: '0', priceCurrency: 'BRL' } }
+  const jsonLd = { '@context': 'https://schema.org', '@type': 'WebApplication', name: 'Juntar Audios Online Gratis', url: 'https://audio.itbooster.com.br/juntar-audios', applicationCategory: 'MultimediaApplication', operatingSystem: 'Web', offers: { '@type': 'Offer', price: '0', priceCurrency: 'BRL' } }
 
   return (
     <>

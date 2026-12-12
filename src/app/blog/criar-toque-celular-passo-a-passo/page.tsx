@@ -1,7 +1,7 @@
 import Breadcrumbs from '@/components/Breadcrumbs'
 import MultiAd from '@/components/MultiAd'
 
-export const metadata = { title: 'Como Criar Toque de Celular: Passo a Passo - Audio Facil', description: 'Guia completo para criar toques personalizados para Android e iPhone usando ferramentas online gratuitas.', alternates: { canonical: 'https://audiofacil.com.br/blog/criar-toque-celular-passo-a-passo' } }
+export const metadata = { title: 'Como Criar Toque de Celular: Passo a Passo - Audio Facil', description: 'Guia completo para criar toques personalizados para Android e iPhone usando ferramentas online gratuitas.', alternates: { canonical: 'https://audio.itbooster.com.br/blog/criar-toque-celular-passo-a-passo' } }
 
 export default function Article() {
   const jsonLd = { '@context': 'https://schema.org', '@type': 'Article', headline: 'Como Criar Toque de Celular: Passo a Passo para Android e iPhone', datePublished: '2026-11-29', author: { '@type': 'Organization', name: 'Audio Facil' }, publisher: { '@type': 'Organization', name: 'Audio Facil' } }

@@ -51,7 +51,7 @@ export default function CriarToque() {
 
   const fmt = (s: number) => `${Math.floor(s / 60)}:${Math.floor(s % 60).toString().padStart(2, '0')}`
 
-  const jsonLd = { '@context': 'https://schema.org', '@type': 'WebApplication', name: 'Criar Toque de Celular Online Gratis', url: 'https://audiofacil.com.br/criar-toque', applicationCategory: 'MultimediaApplication', operatingSystem: 'Web', offers: { '@type': 'Offer', price: '0', priceCurrency: 'BRL' } }
+  const jsonLd = { '@context': 'https://schema.org', '@type': 'WebApplication', name: 'Criar Toque de Celular Online Gratis', url: 'https://audio.itbooster.com.br/criar-toque', applicationCategory: 'MultimediaApplication', operatingSystem: 'Web', offers: { '@type': 'Offer', price: '0', priceCurrency: 'BRL' } }
 
   return (
     <>
