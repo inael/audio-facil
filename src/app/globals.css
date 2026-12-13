@@ -15,12 +15,12 @@
 ::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 3px; }
 ::-webkit-scrollbar-thumb:hover { background: #94a3b8; }
 a, button, input, textarea, select { transition: all 0.2s ease-in-out; }
-*:focus-visible { outline: 2px solid #3b82f6; outline-offset: 2px; }
-::selection { background: #dbeafe; color: #1e3a8a; }
+*:focus-visible { outline: 2px solid #e11d48; outline-offset: 2px; }
+::selection { background: #fce7f3; color: #9f1239; }
 
 @layer utilities {
   .glass-header { background: rgba(255,255,255,0.8); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); }
-  .text-gradient { background: linear-gradient(135deg, #2563eb, #7c3aed); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+  .text-gradient { background: linear-gradient(135deg, #e11d48, #db2777); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
   .card-hover { transition: all 0.3s ease; }
 }
 

@@ -86,7 +86,7 @@ export default function CriarToque() {
                   <input type="range" min="5" max={Math.min(40, duration - start)} step="1" value={ringDuration} onChange={e => setRingDuration(Number(e.target.value))} className="w-full" />
                 </div>
               </div>
-              <div className="bg-violet-50 rounded-lg p-3 text-sm text-violet-800 mb-4">
+              <div className="bg-rose-50 rounded-lg p-3 text-sm text-rose-800 mb-4">
                 Toque: {fmt(start)} ate {fmt(start + ringDuration)} ({ringDuration}s)
                 {ringDuration > 30 && <span className="text-orange-600 ml-2">(toques acima de 30s podem nao funcionar em todos os celulares)</span>}
               </div>
