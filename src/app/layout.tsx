@@ -13,6 +13,7 @@ export const metadata: Metadata = {
   openGraph: { type: 'website', locale: 'pt_BR', url: 'https://audio.itbooster.com.br', siteName: 'Audio Facil', title: 'Audio Facil - Ferramentas de Audio Online Gratis', description: 'Cortar, converter, gravar e editar audio direto no navegador. Gratis e sem cadastro.', images: [{ url: '/og-image.png', width: 1200, height: 630 }] },
   robots: { index: true, follow: true, googleBot: { index: true, follow: true } },
   other: { 'google-adsense-account': 'ca-pub-6549371812887411' },
+  icons: { icon: '/favicon.svg' },
 }
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
